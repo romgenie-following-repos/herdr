@@ -1,3 +1,5 @@
+![Brass shepherd's crook arching over three rounded squares on a base bar; the middle square is solid and the outer two are teal-filled](assets/intro.svg)
+
 # herdr
 
 
